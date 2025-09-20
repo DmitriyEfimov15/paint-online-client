@@ -1,0 +1,11 @@
+.settingsbar {
+    height: $bar-height;
+    display: flex;
+    align-items: center;
+    position: absolute;
+    background-color: #fff;
+    width: 100%;
+    box-shadow: 0 4px 5px gray;
+    top: $bar-height;
+    gap: 10px;
+}

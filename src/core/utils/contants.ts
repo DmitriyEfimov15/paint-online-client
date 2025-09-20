@@ -1,0 +1,1 @@
+export const WEBSOCKET_SERVER=import.meta.env.VITE_WEBSOCKET

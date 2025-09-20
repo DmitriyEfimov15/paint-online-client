@@ -1,0 +1,5 @@
+export const BRUSH = "brush"
+export const RECT = "rect"
+export const CIRCLE = "circle"
+export const ERASER = "eraser"
+export const LINE = "line"
